@@ -96,7 +96,7 @@ Examined captured HTTP requests to understand application communication.
 
 ### 9. Burp Suite target mapping
 
-Reviewed the target site map and request/response information.
+![](Patient-Mediroza-Hospital-Send.png)
 
 ### 10. Patient login assessment
 

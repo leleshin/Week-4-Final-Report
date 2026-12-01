@@ -75,7 +75,7 @@ Reviewed domain resolution and returned address information.
 
 Inspected response headers and redirect behavior to assess transport and web configuration.
 
-![cURL HTTP header analysis](evidence/05.png)
+![](Curl-I-L-medirozahospital.png)
 
 ### 6. Wafw00f detection
 

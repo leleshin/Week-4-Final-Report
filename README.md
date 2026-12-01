@@ -81,7 +81,7 @@ Inspected response headers and redirect behavior to assess transport and web con
 
 Performed a firewall identification check. The output alone does not establish the effectiveness or absence of a WAF.
 
-![Wafw00f detection](evidence/06.png)
+![](wafw00f-medirozahospital.png)
 
 ### 7. DNSRecon enumeration
 

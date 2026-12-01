@@ -109,6 +109,7 @@ The source labels the result as authentication bypass and shows the patient port
 ### 12. Password-protected document identification
 ![](Patient-Password-Cracked1.png)
 ![](Patient-Password-Cracked2.png)
+![](Unsuccessful-Patient-Password-Cracked3.png)
 ![](Patient-Password-Cracked3.png)
 
 Three password prompts are shown on pages 4–5, confirming that the training documents required passwords to open.

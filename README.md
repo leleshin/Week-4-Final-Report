@@ -7,8 +7,6 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skill-Cybersecurity-404040?style=flat-square&labelColor=C00000" />
-  <img src="https://img.shields.io/badge/NetworkWalks-B084-C00000?style=flat-square&labelColor=000000" />
   <img src="https://img.shields.io/badge/Week-04-404040?style=flat-square&labelColor=C00000" />
   <img src="https://img.shields.io/badge/Kali-Linux-404040?style=flat-square&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Burp-Suite-E87500?style=flat-square&labelColor=000000" />

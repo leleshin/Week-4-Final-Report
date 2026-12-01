@@ -134,6 +134,52 @@ The two successful results demonstrate the risk of predictable passwords. An uns
 
 These are qualitative interpretations and recommendations, not independently verified vulnerabilities or calculated CVSS scores. No salary or shareholder exposure is claimed.
 
+## 🚨 Vulnerability Findings and Risk Assessment
+
+The following qualitative ratings are based on the observed training results. They are not calculated CVSS scores. Potential findings require validation before being treated as confirmed vulnerabilities.
+
+| Severity | Color code | Meaning |
+|---|---|---|
+| ![High](https://img.shields.io/badge/RISK-HIGH-D32F2F) | `#D32F2F` | Significant potential impact |
+| ![Medium](https://img.shields.io/badge/RISK-MEDIUM-F59E0B) | `#F59E0B` | Security weakness or control gap requiring review |
+| ![Low](https://img.shields.io/badge/RISK-LOW-2E7D32) | `#2E7D32` | Limited impact or hardening opportunity |
+
+### Findings register
+
+| ID | Finding | Risk | Evidence and potential impact | Recommendation |
+|---|---|---|---|---|
+| W4-01 | Apparent authentication bypass | ![High](https://img.shields.io/badge/HIGH-D32F2F) | Page 4 shows restricted portal access alongside authentication testing. Unauthorized access may result; SQL injection is a suspected, not confirmed, cause. | Review authentication logic, use prepared statements and parameterized queries, and test access controls. |
+| W4-02 | Potential unauthorized document exposure | ![High](https://img.shields.io/badge/HIGH-D32F2F) | Pages 4–5 show three protected report entries and password prompts. Access to confidential documents may be possible following authentication failure. | Enforce per-document server-side authorization and audit downloads. |
+| W4-03 | Predictable PDF passwords | ![High](https://img.shields.io/badge/HIGH-D32F2F) | Pages 6–7 show two successful password recovery results and opened documents. Page 8 shows an unsuccessful attempt followed by an opened third document. | Use unique, randomly generated passwords, modern encryption and secure password delivery. |
+| W4-04 | DMARC monitoring-only policy | ![Medium](https://img.shields.io/badge/MEDIUM-F59E0B) | DNSRecon output shows a monitoring-only policy. Spoofed messages may not be rejected based on DMARC alone. | Validate SPF and DKIM alignment, monitor reports and gradually move to enforcement. |
+| W4-05 | HTTP security header consistency | ![Medium](https://img.shields.io/badge/MEDIUM-F59E0B) | cURL and Burp captures show differing response metadata. Some protective headers are present; inconsistent protection is not established. | Review headers across application routes and infrastructure layers; validate HSTS and CSP where appropriate. |
+| W4-06 | Technology version disclosure | ![Low](https://img.shields.io/badge/LOW-2E7D32) | WhatWeb and Burp captures reveal technology identifiers. This may assist reconnaissance but does not establish exploitation. | Minimize unnecessary version disclosure and maintain patch management. |
+
+### Risk summary
+
+| Risk | Count |
+|---|---:|
+| ![High](https://img.shields.io/badge/HIGH-D32F2F) | 3 |
+| ![Medium](https://img.shields.io/badge/MEDIUM-F59E0B) | 2 |
+| ![Low](https://img.shields.io/badge/LOW-2E7D32) | 1 |
+| **Total qualitative findings and review items** | **6** |
+
+### Detailed recommendations and remediation plan
+
+| Priority | Recommended action | Suggested owner | Proposed timeline | Validation criteria |
+|---|---|---|---|---|
+| P1 | Investigate authentication bypass and correct unsafe query handling | Application development | 24–48 hours | Invalid credentials cannot establish authenticated sessions |
+| P1 | Restrict access to confidential documents | Application development / security | 24–48 hours | Users can access only their authorized records |
+| P1 | Replace predictable document passwords and review access logs | Information security | 7 days | Unique strong passwords and reviewed download events |
+| P2 | Improve email authentication policy | Email administrator | 30 days | Legitimate senders aligned before DMARC enforcement |
+| P2 | Review HTTP security headers and WAF configuration | Infrastructure / security | 14–30 days | Consistent appropriate headers and validated WAF controls |
+| P3 | Reduce unnecessary technology disclosure and review patches | Infrastructure | 30 days | Unnecessary version metadata removed and patch status reviewed |
+| P3 | Conduct authorized remediation retesting | Security assurance | After remediation | Findings closed only with documented verification |
+
+**Assessment limitations:** WAF effectiveness, DNSSEC status, the precise authentication bypass root cause and the third document's password recovery method are not established. Employee salary and shareholder exposure were not verified. The timelines and risk ratings are proposed analyst judgments, not client-approved commitments.
+
+---
+
 ## 💡 What I learned
 
 I developed practical skills in domain reconnaissance, DNS enumeration, HTTP analysis, web technology identification, Burp Suite request inspection, application mapping, authentication security, password auditing and evidence-based reporting. I learned that document protection complements, but cannot replace, effective access control.

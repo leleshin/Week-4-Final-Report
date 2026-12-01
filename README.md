@@ -76,7 +76,7 @@ Only the assigned training application was in scope. Third-party mail and hostin
 
 Registration and registrar context was established through two captures.
 
-![E-01 – WHOIS domain registration](evidence/E-01.jpeg)
+![](Whois_medirozahospital.png)
 
 *Evidence E-01.*
 

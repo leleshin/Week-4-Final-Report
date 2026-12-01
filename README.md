@@ -107,6 +107,9 @@ Examined captured HTTP requests to understand application communication.
 The source labels the result as authentication bypass and shows the patient portal displaying three pathology report entries after the login assessment (page 4). This indicates a potential authentication control failure. The exact server-side cause is not established by the results document alone.
 
 ### 12. Password-protected document identification
+![](Patient-Password-Cracked1.png)
+![](Patient-Password-Cracked2.png)
+![](Patient-Password-Cracked3.png)
 
 Three password prompts are shown on pages 4–5, confirming that the training documents required passwords to open.
 

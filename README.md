@@ -140,9 +140,9 @@ The following qualitative ratings are based on the observed training results. Th
 
 | Severity | Color code | Meaning |
 |---|---|---|
-| ![High](https://img.shields.io/badge/RISK-HIGH-D32F2F) | `#D32F2F` | Significant potential impact |
-| ![Medium](https://img.shields.io/badge/RISK-MEDIUM-F59E0B) | `#F59E0B` | Security weakness or control gap requiring review |
-| ![Low](https://img.shields.io/badge/RISK-LOW-2E7D32) | `#2E7D32` | Limited impact or hardening opportunity |
+| ![High](https://img.shields.io/badge/RISK-HIGH-D32F2F) |Significant potential impact |
+| ![Medium](https://img.shields.io/badge/RISK-MEDIUM-F59E0B) |Security weakness or control gap requiring review |
+| ![Low](https://img.shields.io/badge/RISK-LOW-2E7D32) | Limited impact or hardening opportunity |
 
 ### Findings register
 

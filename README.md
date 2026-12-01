@@ -69,7 +69,7 @@ Reviewed web technology fingerprints and HTTP response information; LiteSpeed ap
 
 Reviewed domain resolution and returned address information.
 
-![NSLookup DNS investigation](evidence/04.png)
+![](nslookup-medirozahospital.png)
 
 ### 5. cURL HTTP header analysis
 

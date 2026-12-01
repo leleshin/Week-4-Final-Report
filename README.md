@@ -113,7 +113,10 @@ The source labels the result as authentication bypass and shows the patient port
 ![](Patient-Password-Cracked3.png)
 
 ### 13. Password-protected document identification result: cracked
-Pages 4–5 show three password prompts, confirming that the training documents required passwords to open.
+![](Patient1-Result1.png)
+![](Patient1-Result2.png)
+![](Patient3-Result3.png)
+
 
 The hash calculator interface is shown on page 6. The subsequent captures document two successful password recovery results, one unsuccessful dictionary attempt and additional terminal activity.
 

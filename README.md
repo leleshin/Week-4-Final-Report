@@ -100,7 +100,7 @@ Examined captured HTTP requests to understand application communication.
 
 ### 10. Patient login assessment
 
-Examined the patient login interface and associated traffic.
+![](Patient-Medirozahospital-Login.png)
 
 ### 11. Authentication bypass assessment
 

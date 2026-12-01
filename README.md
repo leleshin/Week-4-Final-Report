@@ -99,10 +99,10 @@ Examined captured HTTP requests to understand application communication.
 ![](Patient-Mediroza-Hospital-Send.png)
 
 ### 10. Patient login assessment
-
-![](Patient-Medirozahospital-Login.png)
+![](Patient-Medirozahospital-Logins.png)
 
 ### 11. Authentication bypass assessment
+![](Patient-Medirozahospital-Login.png)
 
 The source labels the result as authentication bypass and shows the patient portal displaying three pathology report entries after the login assessment (page 4). This indicates a potential authentication control failure. The exact server-side cause is not established by the results document alone.
 

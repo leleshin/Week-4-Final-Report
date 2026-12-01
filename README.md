@@ -90,7 +90,7 @@ Registration and registrar context was established through two captures.
 
 LiteSpeed was identified; one HTTPS fingerprinting request returned HTTP 403.
 
-![E-03 – WhatWeb fingerprinting](evidence/E-03.jpeg)
+![](whatweb-medirozahospital.png)
 
 *Evidence E-03.*
 

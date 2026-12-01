@@ -80,7 +80,7 @@ Registration and registrar context was established through two captures.
 
 *Evidence E-01.*
 
-![E-02 – WHOIS domain registration](evidence/E-02.jpeg)
+![](Whois_medirozahospital.png)
 
 *Evidence E-02.*
 

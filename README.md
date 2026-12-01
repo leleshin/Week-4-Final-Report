@@ -92,6 +92,7 @@ Reviewed DNS infrastructure and service records. DNS enumeration is not evidence
 ### 8. Burp Suite request inspection
 
 Examined captured HTTP requests to understand application communication.
+![](Burpsuite-Patient-Activities.png)
 
 ### 9. Burp Suite target mapping
 

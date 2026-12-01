@@ -51,13 +51,13 @@ This repository documents my Week 4 practical assessment of the Mediroza General
 
 Reviewed domain registration, registrar and name-server information. Registration data provides context, not proof of a vulnerability.
 
-![WHOIS reconnaissance](evidence/01.png)
+![](Whois_medirozahospital.png)
 
 ### 2. WHOIS second capture
 
 The second WHOIS capture repeats the first in the supplied document.
 
-![WHOIS second capture](evidence/02.png)
+![](Whois_medirozahospital.png)
 
 ### 3. WhatWeb fingerprinting
 

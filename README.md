@@ -104,17 +104,16 @@ Examined captured HTTP requests to understand application communication.
 ### 11. Authentication bypass assessment
 ![](Patient-Medirozahospital-Login.png)
 
-The source labels the result as authentication bypass and shows the patient portal displaying three pathology report entries after the login assessment (page 4). This indicates a potential authentication control failure. The exact server-side cause is not established by the results document alone.
+The source labels the result as authentication bypass and shows the patient portal displaying three pathology report entries after the login assessment (page 4). This indicates a potential authentication control failure. The results document alone does not establish the exact server-side cause.
 
-### 12. Password-protected document identification
+### 12. Hash calculator and password auditing
 ![](Patient-Password-Cracked1.png)
 ![](Patient-Password-Cracked2.png)
 ![](Unsuccessful-Patient-Password-Cracked3.png)
 ![](Patient-Password-Cracked3.png)
 
-Three password prompts are shown on pages 4–5, confirming that the training documents required passwords to open.
-
-### 13. Hash calculator and password auditing
+### 13. Password-protected document identification result: cracked
+Pages 4–5 show three password prompts, confirming that the training documents required passwords to open.
 
 The hash calculator interface is shown on page 6. The subsequent captures document two successful password recovery results, one unsuccessful dictionary attempt and additional terminal activity.
 

@@ -87,7 +87,7 @@ Performed a firewall identification check. The output alone does not establish t
 
 Reviewed DNS infrastructure and service records. DNS enumeration is not evidence of compromise.
 
-![DNSRecon enumeration](evidence/07.png)
+![](dnsrecon-d-medirozahospital.png)
 
 ### 8. Burp Suite request inspection
 

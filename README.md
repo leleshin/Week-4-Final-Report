@@ -63,7 +63,7 @@ The second WHOIS capture repeats the first in the supplied document.
 
 Reviewed web technology fingerprints and HTTP response information; LiteSpeed appears in the output.
 
-![WhatWeb fingerprinting](evidence/03.png)
+![](whatweb-medirozahospital.png)
 
 ### 4. NSLookup DNS investigation
 
